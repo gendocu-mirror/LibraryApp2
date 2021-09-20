@@ -31,7 +31,7 @@ type BookServiceCreateBook = {
   readonly requestStream: false;
   readonly responseStream: false;
   readonly requestType: typeof service_pb.Book;
-  readonly responseType: typeof google_protobuf_empty_pb.Empty;
+  readonly responseType: typeof service_pb.Book;
 };
 
 export class BookService {
@@ -94,11 +94,11 @@ export class BookServiceClient {
   createBook(
     requestMessage: service_pb.Book,
     metadata: grpc.Metadata,
-    callback: (error: ServiceError|null, responseMessage: google_protobuf_empty_pb.Empty|null) => void
+    callback: (error: ServiceError|null, responseMessage: service_pb.Book|null) => void
   ): UnaryResponse;
   createBook(
     requestMessage: service_pb.Book,
-    callback: (error: ServiceError|null, responseMessage: google_protobuf_empty_pb.Empty|null) => void
+    callback: (error: ServiceError|null, responseMessage: service_pb.Book|null) => void
   ): UnaryResponse;
 }
 

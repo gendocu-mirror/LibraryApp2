@@ -37,7 +37,7 @@ BookService.CreateBook = {
   requestStream: false,
   responseStream: false,
   requestType: service_pb.Book,
-  responseType: google_protobuf_empty_pb.Empty
+  responseType: service_pb.Book
 };
 
 exports.BookService = BookService;
